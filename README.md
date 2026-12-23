@@ -30,6 +30,7 @@
 ![](https://img.shields.io/badge/Language-Python-orange)  
 ![](https://img.shields.io/badge/Language-HarmonyOS-orange)  
 ![](https://img.shields.io/badge/Language-GO-orange)
+![](https://img.shields.io/badge/Language-Rust-orange)
 
 
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=YuanJie2001&show_icons=true&theme=radical&cache_seconds=200*300)
